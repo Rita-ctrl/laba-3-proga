@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AuthLib\AuthLib.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\MenuLib\MenuLib.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="menu.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="USERS.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\AuthLib\bin\Debug\net10.0\AuthLib.dll" Link="AuthLib.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\MenuLib\bin\Debug\net10.0-windows\MenuLib.dll" Link="MenuLib.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

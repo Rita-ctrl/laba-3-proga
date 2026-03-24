@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AuthLib/AuthLib.csproj" />
+  <Project Path="MenuLib/MenuLib.csproj" />
+  <Project Path="TestApp/TestApp.csproj" />
+  <Project Path="TestAppDynamic/TestAppDynamic.csproj" />
+</Solution>
